@@ -1,11 +1,7 @@
-* A,B,C,D 13 psi at end
-* B,C, AA, BB, CC, DD 25 psi end of AA
-* D, BB, C 18 psi
-* A, BB, C 17 psi
-* A,B,BB 18 psi
-* B,C,D, AA,CC,DD 21 psi
+* A,B,C,D 25 psi
+* A,B,C,D,DD 25 psi
+* A,B,C,D DD, CC, AA 22 psi
+* A,B,C,D, AA,BB,CC,DD 17 psi
 
-* 8 9,10, 17,18,19 16 psi at bed 10
-* 8: 11-16 13 psiĺ
 
 
